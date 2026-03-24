@@ -1,0 +1,49 @@
+[
+  {
+    "name": "Basic",
+    "price": "$29/month",
+    "id": 1,
+    "description": "Perfect for beginners or those just starting their fitness journey. Access to gym equipment and standard classes.",
+    "features": [
+      "Access to all gym equipment",
+      "3 group classes per week",
+      "Locker room access",
+      "Fitness assessment once a month",
+      "No personal trainer",
+      "Free Wi-Fi",
+      "Access to sauna once a month"
+    ]
+  },
+  {
+    "name": "Standard",
+    "price": "$49/month",
+    "popular": true,
+    "id": 2,
+    "description": "Ideal for regular fitness enthusiasts who want more classes and perks.",
+    "features": [
+      "Access to all gym equipment",
+      "Unlimited group classes",
+      "Locker room & shower access",
+      "Fitness assessment twice a month",
+      "1 personal training session per month",
+      "Free water bottle",
+      "Access to sauna and steam room"
+    ]
+  },
+  {
+    "name": "Premium",
+    "price": "$79/month",
+    "id": 3,
+    "description": "For dedicated members who want full access and premium services.",
+    "features": [
+      "Access to all gym equipment 24/7",
+      "Unlimited group classes",
+      "Locker room & shower access",
+      "Weekly fitness assessments",
+      "4 personal training sessions per month",
+      "Nutrition consultation",
+      "Free gym merchandise",
+      "Priority booking for classes"
+    ]
+  }
+]
